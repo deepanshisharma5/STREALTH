@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STREALTH — Connect. Share. Care.</title>
+  <meta name="description" content="STREALTH is a social wellness app where your daily habits grow a living Health Twin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Navbar -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="STREALTH home">
+        <img src="images/logo.svg" alt="STREALTH logo" class="brand-logo" width="38" height="38">
+        <span class="brand-name">STREALTH</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#problem" class="nav-link">Problem</a></li>
+          <li><a href="#solution" class="nav-link">Solution</a></li>
+          <li><a href="#how-it-works" class="nav-link">How it works</a></li>
+          <li><a href="#demo" class="nav-link">Demo</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#health-twin" class="nav-link">Health Twin</a></li>
+          <li><a href="#privacy" class="nav-link">Privacy</a></li>
+          <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+          <li><a href="#team" class="nav-link">Team</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker">Social Media &times; Healthcare &times; AI</p>
+          <h1 id="hero-title" class="hero-title">
+            Connect.<br>
+            Share. <span class="text-gold">Care.</span>
+          </h1>
+          <p class="hero-subtitle">
+            A social wellness app where your daily habits grow a living Health Twin.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-gold">Explore features</a>
+            <a href="#how-it-works" class="btn btn-outline-light">How it works</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-phones">
+            <figure class="phone-frame phone-front">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img src="images/app-gather.png" alt="STREALTH Gather social wellness feed with 24-hour stories" loading="eager">
+              </div>
+            </figure>
+            <figure class="phone-frame phone-back">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <div class="phone-screen">
+                <img src="images/app-home.png" alt="STREALTH Daily Check-in and Health Twin companion" loading="eager">
+              </div>
+            </figure>
+          </div>
+          <p class="prototype-caption prototype-caption-light">Current prototype, sample data</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Problem -->
+    <section id="problem" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">The Problem</span>
+          <h2 class="section-title">We are connected socially, but disconnected in our wellness journeys.</h2>
+        </div>
+
+        <div class="card-grid card-grid-3">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3 class="card-title">Fragmented wellness</h3>
+            <p class="card-text">Sleep, hydration, mood and cycle records live in separate places.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="card-title">Social without structure</h3>
+            <p class="card-text">Social media connects people but does not track or explain wellness.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v4"/><path d="M12 15h.01"/></svg>
+            </div>
+            <h3 class="card-title">Data without context</h3>
+            <p class="card-text">People hold records but still need help turning patterns into decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Solution -->
+    <section id="solution" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">The Solution</span>
+          <h2 class="section-title">Four pillars working together</h2>
+          <p class="section-lead">STREALTH brings community, daily tracking, personal AI, and user-controlled privacy into one place.</p>
+        </div>
+
+        <div class="card-grid card-grid-4">
+          <article class="card pillar-card reveal">
+            <span class="pill-badge">Pillar 01</span>
+            <h3 class="card-title">Social</h3>
+            <p class="card-text">Community and sharing that turn everyday wellness into mutual encouragement.</p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <span class="pill-badge">Pillar 02</span>
+            <h3 class="card-title">Wellness</h3>
+            <p class="card-text">Tracking and progress across mood, sleep, hydration, activity, and optional cycle logs.</p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <span class="pill-badge">Pillar 03</span>
+            <h3 class="card-title">AI</h3>
+            <p class="card-text">Health Twin assistance that grows with your habits and summarises your permitted data.</p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <span class="pill-badge">Pillar 04</span>
+            <h3 class="card-title">Privacy</h3>
+            <p class="card-text">Consent and user control over what you share, who sees it, and what your Twin can read.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How it works -->
+    <section id="how-it-works" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">How It Works</span>
+          <h2 class="section-title">From daily check-ins to lasting progress</h2>
+        </div>
+
+        <ol class="timeline" aria-label="Five steps of how STREALTH works">
+          <li class="timeline-step reveal">
+            <div class="timeline-marker">1</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Join</h3>
+              <p class="timeline-text">Account and consent setup, putting your preferences first.</p>
+            </div>
+          </li>
+          <li class="timeline-step reveal">
+            <div class="timeline-marker">2</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Connect</h3>
+              <p class="timeline-text">Feed, 24-hour stories, and peer support with your circle.</p>
+            </div>
+          </li>
+          <li class="timeline-step reveal">
+            <div class="timeline-marker">3</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Track</h3>
+              <p class="timeline-text">Log mood, sleep, water, and activity in quick daily check-ins.</p>
+            </div>
+          </li>
+          <li class="timeline-step reveal">
+            <div class="timeline-marker">4</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Understand</h3>
+              <p class="timeline-text">Your Health Twin reads only permitted data to spot patterns.</p>
+            </div>
+          </li>
+          <li class="timeline-step reveal">
+            <div class="timeline-marker">5</div>
+            <div class="timeline-content">
+              <h3 class="timeline-title">Improve</h3>
+              <p class="timeline-text">Guidance, steady progress, and community support over time.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Guided Walkthrough Demo -->
+    <section id="demo" class="section section-burgundy">
+      <div class="container">
+        <div class="section-header section-header-light reveal">
+          <span class="section-eyebrow section-eyebrow-gold">Guided Walkthrough</span>
+          <h2 class="section-title">Watch your Health Twin explain STREALTH</h2>
+          <p class="section-lead section-lead-light">Press play to watch an interactive walkthrough in English with the Health Twin avatar and real prototype screens.</p>
+        </div>
+
+        <div class="demo-player reveal" aria-label="Interactive STREALTH walkthrough player">
+          <div class="demo-chapters" role="tablist" aria-label="Walkthrough scenes">
+            <button type="button" class="demo-chapter is-active" data-scene="0">1. Gather</button>
+            <button type="button" class="demo-chapter" data-scene="1">2. Check-in</button>
+            <button type="button" class="demo-chapter" data-scene="2">3. Whisper</button>
+            <button type="button" class="demo-chapter" data-scene="3">4. Twin AI</button>
+            <button type="button" class="demo-chapter" data-scene="4">5. Bloom</button>
+            <button type="button" class="demo-chapter" data-scene="5">6. Profile</button>
+          </div>
+
+          <div class="demo-stage">
+            <div class="demo-narrator">
+              <div class="demo-avatar-wrap" id="demo-avatar-wrap">
+                <svg class="demo-bird-svg" viewBox="0 0 180 160" role="img" aria-label="Speaking Health Twin avatar">
+                  <defs>
+                    <linearGradient id="demoBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#ffd447"/>
+                      <stop offset="100%" stop-color="#e8b030"/>
+                    </linearGradient>
+                    <linearGradient id="demoWingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#d9778a"/>
+                      <stop offset="100%" stop-color="#7a1f3d"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="90" cy="84" r="68" fill="#ffd447" opacity="0.14"/>
+                  <path class="demo-wing-left" d="M54 84 C26 62 20 96 52 106 Z" fill="url(#demoWingGrad)"/>
+                  <path class="demo-wing-right" d="M126 84 C154 62 160 96 128 106 Z" fill="url(#demoWingGrad)"/>
+                  <ellipse cx="90" cy="90" rx="36" ry="34" fill="url(#demoBodyGrad)"/>
+                  <ellipse cx="90" cy="97" rx="22" ry="20" fill="#fff6d6" opacity="0.7"/>
+                  <path d="M85 57 C83 45 90 43 92 56 C96 46 102 49 96 59 Z" fill="#d9778a"/>
+                  <circle cx="77" cy="82" r="4.2" fill="#222222"/>
+                  <circle cx="75.8" cy="80.5" r="1.4" fill="#ffffff"/>
+                  <circle cx="103" cy="82" r="4.2" fill="#222222"/>
+                  <circle cx="101.8" cy="80.5" r="1.4" fill="#ffffff"/>
+                  <ellipse cx="68" cy="90" rx="5" ry="3" fill="#d9778a" opacity="0.55"/>
+                  <ellipse cx="112" cy="90" rx="5" ry="3" fill="#d9778a" opacity="0.55"/>
+                  <polygon class="demo-beak-top" points="85,88 95,88 90,94" fill="#7a1f3d"/>
+                  <polygon class="demo-beak-bottom" points="86,93 94,93 90,98" fill="#5c142c"/>
+                </svg>
+                <span class="demo-speaking-pill" id="demo-speaking-pill">Ready</span>
+              </div>
+
+              <div class="demo-bubble" aria-live="polite">
+                <span class="demo-scene-label" id="demo-scene-label">Scene 1 of 6 &middot; Gather</span>
+                <p class="demo-caption-text" id="demo-caption-text">
+                  "Hi! I'm your Health Twin. STREALTH opens on Gather, your social wellness feed with 24-hour stories, posts, and care reactions from your circle."
+                </p>
+              </div>
+            </div>
+
+            <div class="demo-screen-wrap">
+              <figure class="phone-frame phone-demo">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <img id="demo-screen-img" src="images/app-gather.png" alt="STREALTH Gather feed and 24-hour stories interface">
+                </div>
+              </figure>
+              <p class="prototype-caption prototype-caption-light">Current prototype, sample data</p>
+            </div>
+          </div>
+
+          <div class="demo-controls">
+            <button type="button" class="demo-btn demo-btn-play" id="demo-play-btn" aria-label="Play walkthrough">
+              <span id="demo-play-icon">&#9654;</span>
+              <span id="demo-play-label">Play Demo</span>
+            </button>
+            <button type="button" class="demo-btn demo-btn-secondary" id="demo-restart-btn" aria-label="Restart walkthrough">
+              &#8634; Restart
+            </button>
+
+            <div class="demo-timeline-wrap">
+              <div class="demo-progress-bar" id="demo-progress-bar" role="progressbar" aria-label="Walkthrough progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="demo-progress-fill" id="demo-progress-fill"></div>
+              </div>
+              <span class="demo-time" id="demo-time">0:00 / 0:54</span>
+            </div>
+
+            <button type="button" class="demo-btn demo-btn-secondary" id="demo-voice-btn" aria-pressed="true" aria-label="Toggle English voice narration">
+              <span id="demo-voice-label">Voice: On</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Features (Tabbed Explorer) -->
+    <section id="features" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Features</span>
+          <h2 class="section-title">Explore the STREALTH modules</h2>
+          <p class="section-lead">Select any module below to explore its interface and features.</p>
+        </div>
+
+        <div class="feature-explorer reveal">
+          <div class="feature-tabs" role="tablist" aria-label="STREALTH feature modules">
+            <button type="button" class="feature-tab is-active" role="tab" id="tab-gather" aria-selected="true" aria-controls="panel-feature" data-feature="gather">
+              <span class="feature-tab-name">Gather</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" id="tab-checkin" aria-selected="false" aria-controls="panel-feature" data-feature="checkin">
+              <span class="feature-tab-name">Daily Check-in</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" id="tab-whisper" aria-selected="false" aria-controls="panel-feature" data-feature="whisper">
+              <span class="feature-tab-name">Whisper</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" id="tab-twin" aria-selected="false" aria-controls="panel-feature" data-feature="twin">
+              <span class="feature-tab-name">Health Twin / Twin AI</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" id="tab-bloom" aria-selected="false" aria-controls="panel-feature" data-feature="bloom">
+              <span class="feature-tab-name">Bloom</span>
+            </button>
+            <button type="button" class="feature-tab" role="tab" id="tab-profile" aria-selected="false" aria-controls="panel-feature" data-feature="profile">
+              <span class="feature-tab-name">Profile</span>
+            </button>
+          </div>
+
+          <div class="feature-panel" id="panel-feature" role="tabpanel" aria-labelledby="tab-gather">
+            <div class="feature-info">
+              <h3 class="feature-title" id="feature-title">Gather</h3>
+              <p class="feature-description" id="feature-description">
+                Feed, 24-hour stories, posts, care reactions, and comments for sharing wellness moments with your circle.
+              </p>
+              <ul class="feature-highlights" id="feature-highlights">
+                <li>24-hour wellness stories</li>
+                <li>Posts with care reactions and comments</li>
+                <li>Built to keep social sharing focused on wellbeing</li>
+              </ul>
+            </div>
+
+            <div class="feature-preview">
+              <figure class="phone-frame phone-single">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen">
+                  <img id="feature-image" src="images/app-gather.png" alt="Gather module prototype screenshot showing wellness feed and 24-hour stories">
+                </div>
+              </figure>
+              <p class="prototype-caption">Current prototype, sample data</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Health Twin (Signature Interactive Section) -->
+    <section id="health-twin" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Interactive Demo</span>
+          <h2 class="section-title">Meet your living Health Twin</h2>
+          <p class="section-lead">Adjust the habit sliders below to see how daily consistency and total days logged shape your Health Twin's score and growth stage.</p>
+        </div>
+
+        <div class="twin-demo-card reveal">
+          <div class="twin-controls">
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="slider-days">Days logged (this week)</label>
+                <output id="val-days" for="slider-days">5 / 7 days</output>
+              </div>
+              <input type="range" id="slider-days" min="0" max="7" step="1" value="5">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="slider-sleep">Nights with 7+ hours sleep</label>
+                <output id="val-sleep" for="slider-sleep">70%</output>
+              </div>
+              <input type="range" id="slider-sleep" min="0" max="100" step="5" value="70">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="slider-water">Average water glasses</label>
+                <output id="val-water" for="slider-water">6 / 8 glasses</output>
+              </div>
+              <input type="range" id="slider-water" min="0" max="8" step="1" value="6">
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="slider-activity">Active days</label>
+                <output id="val-activity" for="slider-activity">60%</output>
+              </div>
+              <input type="range" id="slider-activity" min="0" max="100" step="5" value="60">
+            </div>
+
+            <div class="slider-group slider-group-divider">
+              <div class="slider-header">
+                <label for="slider-total-days">Total days logged (stage rule)</label>
+                <output id="val-total-days" for="slider-total-days">8 days</output>
+              </div>
+              <input type="range" id="slider-total-days" min="0" max="30" step="1" value="8">
+              <p class="slider-hint">Stages unlock when both score and total days logged meet the threshold.</p>
+            </div>
+          </div>
+
+          <div class="twin-stage-panel" aria-live="polite">
+            <div class="twin-stage-header">
+              <span class="pill-badge" id="twin-stage-badge">Stage 3 &middot; Flyer</span>
+              <span class="twin-score-pill"><strong id="twin-score">69</strong> / 100</span>
+            </div>
+
+            <div class="twin-svg-wrap" id="twin-svg-wrap" data-stage="flyer">
+              <svg id="twin-bird-svg" viewBox="0 0 260 220" role="img" aria-labelledby="twin-svg-title twin-svg-desc">
+                <title id="twin-svg-title">Health Twin Bird Companion</title>
+                <desc id="twin-svg-desc">An original illustrated bird whose wings and glow grow across Hatchling, Fledgling, Flyer, and Radiant stages.</desc>
+                <defs>
+                  <radialGradient id="twinAuraGrad" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ffd447" stop-opacity="0.45"/>
+                    <stop offset="70%" stop-color="#d9778a" stop-opacity="0.16"/>
+                    <stop offset="100%" stop-color="#fdedf0" stop-opacity="0"/>
+                  </radialGradient>
+                  <linearGradient id="twinBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffd447"/>
+                    <stop offset="100%" stop-color="#e8b030"/>
+                  </linearGradient>
+                  <linearGradient id="twinWingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#d9778a"/>
+                    <stop offset="100%" stop-color="#7a1f3d"/>
+                  </linearGradient>
+                </defs>
+
+                <!-- Radiant / Stage Glow -->
+                <circle id="bird-aura" cx="130" cy="112" r="90" fill="url(#twinAuraGrad)" opacity="0.25"/>
+                <circle id="bird-ring" cx="130" cy="112" r="78" fill="none" stroke="#e8b030" stroke-width="2" stroke-dasharray="6 6" opacity="0"/>
+
+                <!-- Ground shadow -->
+                <ellipse cx="130" cy="186" rx="46" ry="9" fill="#7a1f3d" opacity="0.12"/>
+
+                <!-- Tail feathers (grow with stage) -->
+                <path id="bird-tail" d="M122 152 L114 172 L130 164 L146 172 L138 152 Z" fill="#7a1f3d" opacity="0.85"/>
+
+                <!-- Left & Right Wings (dynamically updated by script.js per stage) -->
+                <path id="bird-wing-left" d="M88 118 C64 114 58 134 86 140 Z" fill="url(#twinWingGrad)"/>
+                <path id="bird-wing-right" d="M172 118 C196 114 202 134 174 140 Z" fill="url(#twinWingGrad)"/>
+
+                <!-- Feet -->
+                <path d="M116 158 L112 174 M112 174 L105 177 M112 174 L117 177" stroke="#7a1f3d" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M144 158 L148 174 M148 174 L143 177 M148 174 L155 177" stroke="#7a1f3d" stroke-width="3.5" stroke-linecap="round"/>
+
+                <!-- Body -->
+                <ellipse cx="130" cy="122" rx="42" ry="40" fill="url(#twinBodyGrad)"/>
+                <!-- Soft belly highlight -->
+                <ellipse cx="130" cy="130" rx="26" ry="24" fill="#fff6d6" opacity="0.65"/>
+
+                <!-- Head crest -->
+                <path id="bird-crest" d="M124 83 C121 69 130 66 132 82 C136 70 144 73 137 85 Z" fill="#d9778a"/>
+
+                <!-- Eyes & rosy cheeks -->
+                <circle cx="114" cy="112" r="5" fill="#222222"/>
+                <circle cx="112.5" cy="110.2" r="1.7" fill="#ffffff"/>
+                <circle cx="146" cy="112" r="5" fill="#222222"/>
+                <circle cx="144.5" cy="110.2" r="1.7" fill="#ffffff"/>
+                <ellipse cx="104" cy="121" rx="6" ry="3.5" fill="#d9778a" opacity="0.55"/>
+                <ellipse cx="156" cy="121" rx="6" ry="3.5" fill="#d9778a" opacity="0.55"/>
+
+                <!-- Beak -->
+                <polygon points="124,119 136,119 130,129" fill="#7a1f3d"/>
+
+                <!-- Sparkles for Radiant stage -->
+                <g id="bird-sparkles" opacity="0">
+                  <path d="M52 62 L55 70 L63 73 L55 76 L52 84 L49 76 L41 73 L49 70 Z" fill="#ffd447"/>
+                  <path d="M208 58 L210 64 L216 66 L210 68 L208 74 L206 68 L200 66 L206 64 Z" fill="#ffd447"/>
+                  <path d="M130 34 L132 40 L138 42 L132 44 L130 50 L128 44 L122 42 L128 40 Z" fill="#d9778a"/>
+                </g>
+              </svg>
+            </div>
+
+            <p class="twin-stage-summary" id="twin-stage-summary">
+              Wings are spreading! Maintain 65+ score and 7+ total days logged to reach Flyer.
+            </p>
+
+            <div class="twin-breakdown" aria-label="Score breakdown out of 25 each">
+              <div class="breakdown-item">
+                <span>Consistency</span>
+                <strong id="score-consistency">18 / 25</strong>
+              </div>
+              <div class="breakdown-item">
+                <span>Sleep</span>
+                <strong id="score-sleep">18 / 25</strong>
+              </div>
+              <div class="breakdown-item">
+                <span>Water</span>
+                <strong id="score-water">19 / 25</strong>
+              </div>
+              <div class="breakdown-item">
+                <span>Activity</span>
+                <strong id="score-activity">15 / 25</strong>
+              </div>
+            </div>
+
+            <div class="stage-ladder" aria-label="Health Twin stage requirements">
+              <div class="stage-step" data-stage-step="hatchling">
+                <strong>Hatchling</strong>
+                <span>Start</span>
+              </div>
+              <div class="stage-step" data-stage-step="fledgling">
+                <strong>Fledgling</strong>
+                <span>40+ &amp; 3d</span>
+              </div>
+              <div class="stage-step" data-stage-step="flyer">
+                <strong>Flyer</strong>
+                <span>65+ &amp; 7d</span>
+              </div>
+              <div class="stage-step" data-stage-step="radiant">
+                <strong>Radiant</strong>
+                <span>85+ &amp; 14d</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Privacy and Safety -->
+    <section id="privacy" class="section section-burgundy">
+      <div class="container">
+        <div class="section-header section-header-light reveal">
+          <span class="section-eyebrow section-eyebrow-gold">Privacy &amp; Safety</span>
+          <h2 class="section-title">Privacy and safety by design</h2>
+        </div>
+
+        <div class="card-grid card-grid-3">
+          <article class="card card-glass reveal">
+            <h3 class="card-title">Consent for each purpose</h3>
+            <p class="card-text">You decide which data sources your Health Twin can read and when to revoke access.</p>
+          </article>
+          <article class="card card-glass reveal">
+            <h3 class="card-title">You choose your audience</h3>
+            <p class="card-text">Keep check-ins private or share milestones only with the people you pick.</p>
+          </article>
+          <article class="card card-glass reveal">
+            <h3 class="card-title">No health data for ads</h3>
+            <p class="card-text">Health data is not used for advertising — a core design commitment.</p>
+          </article>
+        </div>
+
+        <div class="medical-disclaimer reveal" role="note">
+          <p><strong>Important boundary:</strong> STREALTH is a wellness product, not a medical device. It does not diagnose, prescribe or replace clinicians.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Now -->
+    <section id="why-now" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Why Now</span>
+          <h2 class="section-title">India's digital wellness moment</h2>
+        </div>
+
+        <div class="card-grid card-grid-4">
+          <article class="card stat-card reveal">
+            <p class="stat-number" data-counter data-target="1.04" data-decimals="2" data-suffix="B">1.04B</p>
+            <p class="stat-label">Internet users in India, Oct 2026</p>
+            <p class="stat-source">Source: DataReportal</p>
+          </article>
+
+          <article class="card stat-card reveal">
+            <p class="stat-number" data-counter data-target="573" data-decimals="0" data-suffix="M">573M</p>
+            <p class="stat-label">Social media user identities</p>
+            <p class="stat-source">Source: DataReportal</p>
+          </article>
+
+          <article class="card stat-card reveal">
+            <p class="stat-number" data-counter data-target="90" data-decimals="0" data-prefix="About " data-suffix="%">About 90%</p>
+            <p class="stat-label">Of surveyed Indians use health apps or wearables</p>
+            <p class="stat-source">Source: PwC Voice of the Consumer 2026, 1,005 respondents</p>
+          </article>
+
+          <article class="card stat-card reveal">
+            <p class="stat-number" data-counter data-target="14.5" data-decimals="1" data-prefix="$" data-suffix="B">$14.5B</p>
+            <p class="stat-label">India e-health market in 2025</p>
+            <p class="stat-source">Source: IMARC Group</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Roadmap -->
+    <section id="roadmap" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Roadmap</span>
+          <h2 class="section-title">Planned product roadmap</h2>
+        </div>
+
+        <div class="card-grid card-grid-4">
+          <article class="card roadmap-card reveal">
+            <span class="status-badge status-planned">Planned</span>
+            <h3 class="card-title">Alpha</h3>
+            <p class="card-text">Gather-first navigation (Gather, Check-in, Whisper, Twin AI, Bloom, Profile), Pictorial Bloom, and sign-in/sign-up gate.</p>
+          </article>
+
+          <article class="card roadmap-card reveal">
+            <span class="status-badge status-planned">Planned</span>
+            <h3 class="card-title">Beta</h3>
+            <p class="card-text">Real accounts, messaging, consent controls, and security fixes.</p>
+          </article>
+
+          <article class="card roadmap-card reveal">
+            <span class="status-badge status-planned">Planned</span>
+            <h3 class="card-title">Pilot</h3>
+            <p class="card-text">Moderated anonymous chat, Bloom Connect, and safety review.</p>
+          </article>
+
+          <article class="card roadmap-card reveal">
+            <span class="status-badge status-planned">Planned</span>
+            <h3 class="card-title">Release</h3>
+            <p class="card-text">Full release bringing verified safety, consent, and community together.</p>
+          </article>
+        </div>
+
+        <div class="later-ideas reveal">
+          <h3 class="later-ideas-title">Later ideas</h3>
+          <ul class="ideas-list">
+            <li>Bloom History Sync</li>
+            <li>Friend challenges with XP and badges</li>
+            <li>Ingredient-based recipes</li>
+            <li>Conversational BMI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Business Model -->
+    <section id="business-model" class="section section-soft">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Future strategy, not live</span>
+          <h2 class="section-title">Planned sustainability model</h2>
+        </div>
+
+        <div class="card-grid card-grid-4">
+          <article class="card reveal">
+            <h3 class="card-title">Plus subscription</h3>
+            <p class="card-text">Optional premium tier for extended personal wellness insights.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card-title">Expert-led circles</h3>
+            <p class="card-text">Guided wellness communities hosted by qualified facilitators.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card-title">Wellness for teams</h3>
+            <p class="card-text">Group wellbeing programs designed for organisations.</p>
+          </article>
+          <article class="card reveal">
+            <h3 class="card-title">Care partners</h3>
+            <p class="card-text">Shared progress with trusted care partners, only with explicit consent.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Team -->
+    <section id="team" class="section section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">The Team</span>
+          <h2 class="section-title">Built by NULL THEORY</h2>
+        </div>
+
+        <div class="card-grid card-grid-4">
+          <article class="card team-card reveal">
+            <div class="team-avatar" aria-hidden="true">DS</div>
+            <h3 class="card-title">Deepanshi Sharma</h3>
+            <p class="team-role">Team Leader</p>
+          </article>
+
+          <article class="card team-card reveal">
+            <div class="team-avatar" aria-hidden="true">NB</div>
+            <h3 class="card-title">Naitik Bansal</h3>
+            <p class="team-role">Team Member</p>
+          </article>
+
+          <article class="card team-card reveal">
+            <div class="team-avatar" aria-hidden="true">PD</div>
+            <h3 class="card-title">Prateek Dwivedi</h3>
+            <p class="team-role">Team Member</p>
+          </article>
+
+          <article class="card team-card reveal">
+            <div class="team-avatar" aria-hidden="true">KA</div>
+            <h3 class="card-title">Kashish Arora</h3>
+            <p class="team-role">Team Member</p>
+          </article>
+        </div>
+
+        <div class="contact-card reveal">
+          <p class="contact-label">Contact &amp; Inquiries</p>
+          <a href="mailto:strealth.connect.share.care@gmail.com" class="contact-email">strealth.connect.share.care@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="STREALTH logo" width="28" height="28">
+        <span>STREALTH | Connect. Share. Care.</span>
+      </div>
+      <p class="footer-meta">
+        Built by NULL THEORY &middot;
+        <a href="mailto:strealth.connect.share.care@gmail.com" class="footer-link">strealth.connect.share.care@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
